@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>README cards</title>
+<!--
+  Source for the README images (same design language as the banner).
+  One file, many images: each .item is shown on its own by opening  readme-cards.html#<id>
+  and screenshotted at the size listed in render-cards.ps1.
+-->
+<style>
+  :root{
+    --text:#17150F; --muted:#6B6558; --accent:#D6401F;
+    --surface:#FFFAF0; --hair:rgba(23,21,15,.28);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{background:transparent;overflow:hidden}
+  body{font-family:"Segoe UI Variable Text","Segoe UI",sans-serif;color:var(--text);-webkit-font-smoothing:antialiased}
+  .item{display:none;position:absolute;left:0;top:0}
+  .item:target{display:block}
+
+  .mono{font-family:"Cascadia Mono",Consolas,monospace}
+  .cond{font-family:"Bahnschrift",Impact,sans-serif;font-stretch:75%;font-weight:600}
+  .tag{font-family:"Cascadia Mono",Consolas,monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .tag b{font-weight:400;color:var(--accent)}
+
+  .card{position:absolute;left:0;top:0;background:var(--surface);border:2px solid var(--text);border-radius:8px;
+        box-shadow:6px 6px 0 var(--text);overflow:hidden}
+  .chips{display:flex;flex-wrap:wrap;gap:6px}
+  .chips span{font-family:"Cascadia Mono",Consolas,monospace;font-size:11px;line-height:1;padding:5px 8px;
+              border:1.5px solid var(--text);border-radius:3px;white-space:nowrap}
+  .chips span.priv{border-style:dashed;border-color:var(--muted);color:var(--muted)}
+
+  /* ---------- project card (432x260) ---------- */
+  .proj .card{width:432px;height:232px;padding:18px 20px}
+  .proj .top{display:flex;justify-content:space-between;align-items:flex-start}
+  .proj svg{width:46px;height:46px;display:block}
+  .proj h3{margin-top:12px;font-size:29px;line-height:1;letter-spacing:.005em}
+  .proj p{margin-top:8px;font-size:13.5px;line-height:1.45;color:#3a372e}
+  .proj .chips{position:absolute;left:20px;right:20px;bottom:18px;padding-top:12px;border-top:1px solid var(--hair)}
+
+  /* ---------- shipped hero (872x210) ---------- */
+  .hero .card{width:872px;height:210px}
+  .hero .cols{display:grid;grid-template-columns:262px 1fr 168px;height:100%}
+  .hero .col{padding:20px 24px;position:relative}
+  .hero .col + .col{border-left:1px solid var(--hair)}
+  .hero .big{margin-top:14px;font-size:96px;line-height:.8;color:var(--accent)}
+  .hero .cap{margin-top:4px;font-size:11.5px;color:var(--muted)}
+  .hero h3{margin-top:14px;font-size:36px;line-height:1}
+  .hero p{margin-top:10px;font-size:14.5px;line-height:1.5;color:#3a372e;max-width:380px}
+  .hero .chips{position:absolute;left:24px;bottom:20px}
+  .hero .rate{margin-top:14px;font-size:64px;line-height:.85}
+  .hero .rate small{font-size:26px;color:var(--accent);margin-left:2px}
+  .hero svg{position:absolute;right:20px;bottom:18px;width:42px;height:42px}
+
+  /* ---------- in development strip (872x104, dashed, no shadow) ---------- */
+  .wip .card{width:872px;height:104px;box-shadow:none;border:2px dashed var(--text);padding:0}
+  .wip .cols{display:grid;grid-template-columns:150px 1fr 1fr;height:100%;align-items:center}
+  .wip .lab{padding-left:22px}
+  .wip .lab .tag{color:var(--accent)}
+  .wip .lab .sub{margin-top:6px;font-family:"Cascadia Mono",Consolas,monospace;font-size:10.5px;color:var(--muted)}
+  .wip .it{display:flex;gap:14px;align-items:center;padding-left:22px;border-left:1px solid var(--hair);height:64px}
+  .wip svg{width:38px;height:38px;flex:none}
+  .wip h3{font-size:23px;line-height:1}
+  .wip .chips{margin-top:8px}
+
+  /* ---------- stack matrix (872x?) ---------- */
+  .stack .card{width:872px;height:354px;padding:20px 26px}
+  .stack .head{display:flex;justify-content:space-between;align-items:center;padding-bottom:12px;border-bottom:1px solid var(--hair)}
+  .stack .legend{display:flex;gap:18px;font-family:"Cascadia Mono",Consolas,monospace;font-size:10.5px;color:var(--muted)}
+  .stack .legend i{display:inline-block;width:22px;height:11px;border:1.5px solid var(--text);border-radius:2px;margin-right:7px;vertical-align:-2px}
+  .stack .legend i.d{border-style:dashed;border-color:var(--muted)}
+  .stack .grid{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;column-gap:34px;row-gap:20px}
+  .stack h4{font-size:24px;line-height:1;margin-bottom:9px}
+  .stack h4 em{font-style:normal;font-family:"Cascadia Mono",Consolas,monospace;font-weight:400;font-size:10.5px;color:var(--accent);margin-right:9px;vertical-align:3px}
+
+  .ic{fill:none;stroke:var(--text);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+  .ink{fill:var(--text);stroke:none}
+  .acc{fill:var(--accent);stroke:none}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-phone" viewBox="0 0 64 64"><g class="ic"><rect x="19" y="6" width="26" height="52" rx="7"/><line x1="27" y1="53" x2="37" y2="53" stroke-width="2"/></g><rect class="ink" x="27" y="10" width="10" height="3.6" rx="1.8"/><rect class="acc" x="23" y="18" width="18" height="28" rx="2.5"/></symbol>
+    <symbol id="i-browser" viewBox="0 0 64 64"><g class="ic"><rect x="7" y="13" width="50" height="38" rx="4.5"/><line x1="7" y1="23" x2="57" y2="23"/><line x1="35" y1="31" x2="51" y2="31"/><line x1="35" y1="37" x2="51" y2="37"/><line x1="35" y1="43" x2="45" y2="43"/></g><circle class="ink" cx="13" cy="18" r="1.4"/><circle class="ink" cx="18" cy="18" r="1.4"/><circle class="ink" cx="23" cy="18" r="1.4"/><rect class="acc" x="13" y="29" width="16" height="16" rx="2"/></symbol>
+    <symbol id="i-server" viewBox="0 0 64 64"><g class="ic"><rect x="10" y="8" width="44" height="14" rx="3.5"/><rect x="10" y="25" width="44" height="14" rx="3.5"/><rect x="10" y="42" width="44" height="14" rx="3.5"/><line x1="30" y1="15" x2="47" y2="15"/><line x1="30" y1="32" x2="47" y2="32"/><line x1="30" y1="49" x2="47" y2="49"/></g><circle class="acc" cx="19" cy="15" r="2.4"/><circle class="ink" cx="19" cy="32" r="2.4"/><circle class="ink" cx="19" cy="49" r="2.4"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 64 64"><g class="ic"><path d="M12 12h40a5 5 0 0 1 5 5v24a5 5 0 0 1-5 5H30L19 56V46h-7a5 5 0 0 1-5-5V17a5 5 0 0 1 5-5z"/></g><circle class="acc" cx="21" cy="29" r="3"/><circle class="ink" cx="32" cy="29" r="3"/><circle class="ink" cx="43" cy="29" r="3"/></symbol>
+    <symbol id="i-play" viewBox="0 0 64 64"><g class="ic"><path d="M16 9 L52 32 L16 55 Z"/></g><path class="acc" d="M24 22 L40 32 L24 42 Z"/></symbol>
+  </defs>
+</svg>
+
+<!-- 01 -->
+<div class="item proj" id="p-address"><div class="card">
+  <div class="top"><svg><use href="#i-server"/></svg><span class="tag"><b>01</b> &nbsp;Full-stack</span></div>
+  <h3 class="cond">Address-Book-App</h3>
+  <p>Contacts manager with search, input validation and Swagger docs. A zoneless Angular 20 front end on a .NET 9 Web API.</p>
+  <div class="chips"><span>Angular 20</span><span>Signals</span><span>.NET 9</span><span>EF Core</span><span>SQLite</span></div>
+</div></div>
+
+<!-- 02 -->
+<div class="item proj" id="p-storefront"><div class="card">
+  <div class="top"><svg><use href="#i-browser"/></svg><span class="tag"><b>02</b> &nbsp;Angular</span></div>
+  <h3 class="cond">Storefront</h3>
+  <p>E-commerce storefront with cart state on Signals and computed totals, RxJS for HTTP, and unit tests.</p>
+  <div class="chips"><span>Angular 19</span><span>Signals</span><span>RxJS</span><span>Unit tests</span></div>
+</div></div>
+
+<!-- 03 -->
+<div class="item proj" id="p-pokedex"><div class="card">
+  <div class="top"><svg><use href="#i-phone"/></svg><span class="tag"><b>03</b> &nbsp;Flutter</span></div>
+  <h3 class="cond">PokedexApp</h3>
+  <p>PokéAPI client with Firebase email sign-in, favourites saved per user, and light and dark themes.</p>
+  <div class="chips"><span>Provider</span><span>Firebase Auth</span><span>shared_preferences</span></div>
+</div></div>
+
+<!-- 04 -->
+<div class="item proj" id="p-capitec"><div class="card">
+  <div class="top"><svg><use href="#i-phone"/></svg><span class="tag"><b>04</b> &nbsp;Flutter UI</span></div>
+  <h3 class="cond">Capitec-App-Clone</h3>
+  <p>Banking app UI study: PIN sign-in, dashboard and QR scanning. A learning project, not affiliated with Capitec.</p>
+  <div class="chips"><span>Flutter</span><span>Dart</span><span>mobile_scanner</span></div>
+</div></div>
+
+<!-- shipped -->
+<div class="item hero" id="difela"><div class="card"><div class="cols">
+  <div class="col">
+    <span class="tag"><b>Shipped</b> &nbsp;Google Play</span>
+    <div class="big cond">50K+</div>
+    <div class="cap">downloads</div>
+  </div>
+  <div class="col">
+    <h3 class="cond">Difela Tsa Sione &ndash; Hymns</h3>
+    <p>An offline hymnbook with translations, bookmarks, themes and quick search. Built, released and maintained in Flutter.</p>
+    <div class="chips"><span>Flutter</span><span>Dart</span><span>Google Play</span></div>
+  </div>
+  <div class="col">
+    <span class="tag">Rating</span>
+    <div class="rate cond">4.3<small>&#9733;</small></div>
+    <svg><use href="#i-play"/></svg>
+  </div>
+</div></div></div>
+
+<!-- in development -->
+<div class="item wip" id="building"><div class="card"><div class="cols">
+  <div class="lab"><span class="tag"><b>In development</b></span><div class="sub">not public yet</div></div>
+  <div class="it"><svg><use href="#i-phone"/></svg><div><h3 class="cond">Food-delivery app</h3><div class="chips"><span>Flutter</span><span>Dart</span></div></div></div>
+  <div class="it"><svg><use href="#i-chat"/></svg><div><h3 class="cond">Mental-health chatbot</h3><div class="chips"><span>Next.js</span><span>TypeScript</span><span>GenAI</span></div></div></div>
+</div></div></div>
+
+<!-- stack -->
+<div class="item stack" id="stack"><div class="card">
+  <div class="head">
+    <span class="tag"><b>Stack</b> &nbsp;what I build with</span>
+    <div class="legend"><span><i></i>public repo or store listing</span><span><i class="d"></i>not public: work or in development</span></div>
+  </div>
+  <div class="grid">
+    <div><h4 class="cond"><em>A</em>Angular</h4><div class="chips"><span>Angular 19&ndash;20</span><span>TypeScript</span><span>Signals</span><span>RxJS</span><span>Angular Material</span><span class="priv">NgRx</span><span class="priv">Micro frontends</span></div></div>
+    <div><h4 class="cond"><em>B</em>Flutter</h4><div class="chips"><span>Flutter</span><span>Dart</span><span>Provider</span><span>Firebase</span><span>QR scanning</span><span>Store releases</span></div></div>
+    <div><h4 class="cond"><em>C</em>.NET</h4><div class="chips"><span>C#</span><span>ASP.NET Core</span><span>EF Core</span><span>REST</span><span>Swagger</span><span>SQL</span><span class="priv">NSwag</span><span class="priv">Microservices</span></div></div>
+    <div><h4 class="cond"><em>D</em>Next.js</h4><div class="chips"><span>Next.js App Router</span><span>TypeScript</span><span>Tailwind CSS</span><span>daisyUI</span></div></div>
+    <div><h4 class="cond"><em>E</em>Generative AI</h4><div class="chips"><span class="priv">LLM chat interfaces</span></div></div>
+    <div><h4 class="cond"><em>F</em>Cloud and testing</h4><div class="chips"><span>Git</span><span class="priv">Azure (AZ-900)</span><span class="priv">Vercel</span><span class="priv">Supabase</span><span class="priv">Cypress</span></div></div>
+  </div>
+</div></div>
+
+</body>
+</html>

@@ -4,54 +4,25 @@
 
 Johannesburg, South Africa · [LinkedIn](https://www.linkedin.com/in/deltas-lee/) · [Email](mailto:deltaslep@gmail.com) · [HackerRank](https://www.hackerrank.com/profile/deltaslep)
 
-Full-stack engineer with about five years of professional experience. At LexisNexis I build Angular and TypeScript front ends and C# .NET REST APIs for legal products, including Lexis+ AI for France. Through Mzansi WebApps I design, build and publish Flutter apps for Android, iOS and the web.
-
-Open to senior Angular and Flutter roles.
+Angular and Next.js on the web, Flutter on mobile, .NET behind both. Below: what I've shipped, what I'm building, and the code you can read. Open to senior Angular and Flutter roles.
 
 ## Shipped
 
-- **[Difela Tsa Sione – Hymns](https://play.google.com/store/apps/details?id=com.difela.hymns)** — Flutter app on Google Play with 50K+ downloads, rated 4.3. An offline hymnbook with translations, bookmarks, themes and quick search.
+[![Difela Tsa Sione – Hymns, a Flutter app on Google Play. 50K+ downloads, rated 4.3. An offline hymnbook with translations, bookmarks, themes and quick search.](assets/card-difela.png)](https://play.google.com/store/apps/details?id=com.difela.hymns)
 
 ## In development
 
-- **Food-delivery app** — Flutter.
-- **Mental-health chatbot** — Next.js, TypeScript and generative AI. Not public yet.
+![In development, not public yet: a Flutter food-delivery app, and a mental-health chatbot built with Next.js, TypeScript and generative AI.](assets/card-building.png)
 
-## Selected projects
+## Selected work
 
-Public repositories where I practise production patterns.
+<a href="https://github.com/Deltas-Lee/Address-Book-App"><img src="assets/card-address-book.png" width="49%" alt="Address-Book-App, full-stack. Contacts manager with search, input validation and Swagger docs. A zoneless Angular 20 front end on a .NET 9 Web API. Angular 20, Signals, .NET 9, EF Core, SQLite."></a>
+<a href="https://github.com/Deltas-Lee/Storefront"><img src="assets/card-storefront.png" width="49%" alt="Storefront, Angular. E-commerce storefront with cart state on Signals and computed totals, RxJS for HTTP, and unit tests. Angular 19, Signals, RxJS."></a>
+<a href="https://github.com/Deltas-Lee/PokedexApp"><img src="assets/card-pokedex.png" width="49%" alt="PokedexApp, Flutter. PokéAPI client with Firebase email sign-in, favourites saved per user, and light and dark themes. Provider, Firebase Auth, shared_preferences."></a>
+<a href="https://github.com/Deltas-Lee/Capitec-App-Clone"><img src="assets/card-capitec.png" width="49%" alt="Capitec-App-Clone, Flutter UI. Banking app UI study with PIN sign-in, dashboard and QR scanning. A learning project, not affiliated with Capitec. Flutter, Dart, mobile_scanner."></a>
 
-- **[Storefront](https://github.com/Deltas-Lee/Storefront)** — Angular 19 e-commerce storefront covering state management, routing and user experience, with tests and screenshots in the repo.
-- **[Address-Book-App](https://github.com/Deltas-Lee/Address-Book-App)** — Angular front end with a .NET Web API, Entity Framework Core and SQLite, documented with Swagger. Includes tests.
-- **[PokedexApp](https://github.com/Deltas-Lee/PokedexApp)** — Flutter app built with Clean Architecture. Includes tests.
-- **[Capitec-App-Clone](https://github.com/Deltas-Lee/Capitec-App-Clone)** — Flutter UI study of a banking app: PIN sign-in, dashboard and QR scanning. A learning project, not affiliated with Capitec.
+More: [FlagExplorerApp](https://github.com/Deltas-Lee/FlagExplorerApp) (Angular and .NET 8), [eCommerce--Admin-Dashboard](https://github.com/Deltas-Lee/eCommerce--Admin-Dashboard) (Angular 19) and [Basic-Next.js-App](https://github.com/Deltas-Lee/Basic-Next.js-App) (Next.js App Router with Tailwind CSS).
 
 ## Stack
 
-- **Front end:** Angular, TypeScript, RxJS, NgRx, Angular Material, micro frontends, Next.js, Tailwind CSS
-- **Mobile:** Flutter, Dart (Android, iOS)
-- **Back end:** C#, .NET, REST APIs, microservices, Entity Framework Core, SQL, Swagger and NSwag
-- **Cloud and tools:** Azure, Vercel, Firebase, Supabase, Git and GitHub, Cypress
-
-## Experience
-
-**Software Engineer III · LexisNexis** — LN South Africa, working on Lexis+ AI France · Mar 2022 – present
-
-- Build full-stack features across Angular and TypeScript micro frontends and C# .NET REST APIs for Lexis+ AI France, a generative-AI legal research product over 25 million French legal documents.
-- Worked on the rewrite of Nedbank's home-loan conveyancing client, Lexis WebConvey, from a legacy Windows Forms application to Angular, covering Swagger and NSwag integration with legacy WCF services, Active Directory and JWT authentication, and Cypress tests.
-- Review code, mentor teammates and take part in architecture decisions.
-
-**Flutter Developer · Mzansi WebApps** — Jan 2023 – present
-
-- Own the full mobile lifecycle in Flutter and Dart, from design and code to release and maintenance, for Android, iOS and the web.
-- Published Difela Tsa Sione – Hymns on Google Play, now at 50K+ downloads.
-- Build Next.js web apps and a Flutter food-delivery app that is still in development.
-
-**Earlier:** Software Developer at AOLC (Oct 2021 – Oct 2022), full-stack .NET work on a customer ticketing system, Web APIs and SQL. Technical Writer at Code Maze (Aug – Nov 2023), ASP.NET Core and REST guides.
-
-## Education and certifications
-
-- BSc Information Technology, North-West University (2018 – 2020)
-- Microsoft Certified: Azure Fundamentals (AZ-900)
-- Certified Automation Professional (CAP)
-- Intermediate SQL
+![Stack. Angular: Angular 19 to 20, TypeScript, Signals, RxJS and Angular Material in public repos, plus NgRx and micro frontends not public. Flutter: Flutter, Dart, Provider, Firebase, QR scanning and store releases. .NET: C#, ASP.NET Core, EF Core, REST, Swagger and SQL in public repos, plus NSwag and microservices not public. Next.js: App Router, TypeScript, Tailwind CSS, daisyUI. Generative AI: LLM chat interfaces, in development and not public. Cloud and testing: Git, plus Azure (AZ-900), Vercel, Supabase and Cypress not public. Solid outlines mean a public repo or store listing; dashed outlines mean work or in-development projects that are not public.](assets/stack.png)
