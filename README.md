@@ -1,6 +1,6 @@
-# Deltas Lephalala
+![Senior Angular Developer and Flutter App Developer. Full-stack web and mobile, Johannesburg. 50k downloads on a production Flutter app.](assets/banner.png)
 
-**Senior Angular Developer · Flutter App Developer**
+# Deltas Lephalala
 
 Johannesburg, South Africa · [LinkedIn](https://www.linkedin.com/in/deltas-lee/) · [Email](mailto:deltaslep@gmail.com) · [HackerRank](https://www.hackerrank.com/profile/deltaslep)
 
