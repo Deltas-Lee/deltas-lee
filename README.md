@@ -1,142 +1,57 @@
-<div align="center">
+# Deltas Lephalala
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:06B6D4&height=180&section=header&text=Hi,%20I'm%20Deltas%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="header banner" />
+**Senior Angular Developer · Flutter App Developer**
 
-<a href="https://github.com/Deltas-Lee">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=06B6D4&center=true&vCenter=true&width=600&lines=Senior+Frontend+Engineer;React+%26+Next.js+Specialist;Design+systems+%26+performance+nerd;Building+accessible,+fast+web+apps" alt="Typing SVG" />
-</a>
+Johannesburg, South Africa · [LinkedIn](https://www.linkedin.com/in/deltas-lee/) · [Email](mailto:deltaslep@gmail.com) · [HackerRank](https://www.hackerrank.com/profile/deltaslep)
 
-<p>
-  📍 South Africa &nbsp;·&nbsp; 🏢 <a href="#">LexisNexis France</a> &nbsp;·&nbsp; 💼 5+ years shipping production software
-</p>
+Full-stack engineer with about five years of professional experience. At LexisNexis I build Angular and TypeScript front ends and C# .NET REST APIs for legal products, including Lexis+ AI for France. Through Mzansi WebApps I design, build and publish Flutter apps for Android, iOS and the web.
 
-<a href="https://www.linkedin.com/in/deltas-lee/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="30" alt="LinkedIn" />
-</a>
-<a href="https://www.hackerrank.com/profile/deltaslep" target="_blank">
-  <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" height="30" alt="HackerRank" />
-</a>
-<a href="mailto:deltaslep@gmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="30" alt="Email" />
-</a>
+Open to senior Angular and Flutter roles.
 
-</div>
+## Shipped
 
----
+- **[Difela Tsa Sione – Hymns](https://play.google.com/store/apps/details?id=com.difela.hymns)** — Flutter app on Google Play with 50K+ downloads, rated 4.3. An offline hymnbook with translations, bookmarks, themes and quick search.
 
-## 👨🏽‍💻 About
+## In development
 
-Staff-level frontend engineer focused on design systems, performance architecture, and accessibility at scale — currently leading frontend architecture at **LexisNexis France**, where I drive migration from legacy Windows Form monoliths to a modern Angular and React/Next.js stack.
+- **Food-delivery app** — Flutter.
+- **Mental-health chatbot** — Next.js, TypeScript and generative AI. Not public yet.
 
-Core areas of depth: component library design, Core Web Vitals optimization, WCAG 2.1 AA compliance, and developer tooling. I regularly mentor mid-level engineers through code review and architecture decisions.
+## Selected projects
 
-- 🔭 **Current:** Full-stack Development & design systems at **LexisNexis France**
-- 🌱 **Exploring:** Microfrontend composition, AI-augmented UI patterns, and .Net Microservices
-- 🤝 **Seeking:** Senior/Staff Frontend roles where I can own technical direction and platform decisions
+Public repositories where I practise production patterns.
 
----
+- **[Storefront](https://github.com/Deltas-Lee/Storefront)** — Angular 19 e-commerce storefront covering state management, routing and user experience, with tests and screenshots in the repo.
+- **[Address-Book-App](https://github.com/Deltas-Lee/Address-Book-App)** — Angular front end with a .NET Web API, Entity Framework Core and SQLite, documented with Swagger. Includes tests.
+- **[PokedexApp](https://github.com/Deltas-Lee/PokedexApp)** — Flutter app built with Clean Architecture. Includes tests.
+- **[Capitec-App-Clone](https://github.com/Deltas-Lee/Capitec-App-Clone)** — Flutter UI study of a banking app: PIN sign-in, dashboard and QR scanning. A learning project, not affiliated with Capitec.
 
-## 🛠 Core Stack
+## Stack
 
-**Frontend**
+- **Front end:** Angular, TypeScript, RxJS, NgRx, Angular Material, micro frontends, Next.js, Tailwind CSS
+- **Mobile:** Flutter, Dart (Android, iOS)
+- **Back end:** C#, .NET, REST APIs, microservices, Entity Framework Core, SQL, Swagger and NSwag
+- **Cloud and tools:** Azure, Vercel, Firebase, Supabase, Git and GitHub, Cypress
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+## Experience
 
-**Tooling & Testing**
+**Software Engineer III · LexisNexis** — LN South Africa, working on Lexis+ AI France · Mar 2022 – present
 
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+- Build full-stack features across Angular and TypeScript micro frontends and C# .NET REST APIs for Lexis+ AI France, a generative-AI legal research product over 25 million French legal documents.
+- Worked on the rewrite of Nedbank's home-loan conveyancing client, Lexis WebConvey, from a legacy Windows Forms application to Angular, covering Swagger and NSwag integration with legacy WCF services, Active Directory and JWT authentication, and Cypress tests.
+- Review code, mentor teammates and take part in architecture decisions.
 
-**Backend & Platform** *(I work full-stack when needed)*
+**Flutter Developer · Mzansi WebApps** — Jan 2023 – present
 
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+- Own the full mobile lifecycle in Flutter and Dart, from design and code to release and maintenance, for Android, iOS and the web.
+- Published Difela Tsa Sione – Hymns on Google Play, now at 50K+ downloads.
+- Build Next.js web apps and a Flutter food-delivery app that is still in development.
 
----
+**Earlier:** Software Developer at AOLC (Oct 2021 – Oct 2022), full-stack .NET work on a customer ticketing system, Web APIs and SQL. Technical Writer at Code Maze (Aug – Nov 2023), ASP.NET Core and REST guides.
 
-## 💼 Experience
+## Education and certifications
 
-**Software Engineer** · *LexisNexis* — France (Remote) · `Feb 2023 – Present`
-- Works on legal research products serving thousands of daily professional users.
-- Architected a shared **Angular + TypeScript** component library and **Storybook** design system, cutting feature delivery time by ~30% across squads.
-- Drove the incremental migration of legacy **WindowsForm** modules to a modern **Angular** stack, improving Largest Contentful Paint by ~40%.
-- Champion accessibility (WCAG 2.1 AA) and Core Web Vitals as first-class engineering metrics; mentor mid-level engineers in code review and frontend best practices.
-- **Stack:** Angular, React, Next.js, TypeScript, Tailwind CSS, Storybook, .NET APIs, Azure
-
-**Flutter Developer** · *Mzansi WebApps* — South Africa · `Jan 2021 – present`
-- Built responsive, data-heavy dashboards in **React** and **Next.js** for fintech and enterprise clients.
-- Introduced **Jest** and component-level testing to a previously untested codebase, raising coverage from ~10% to 75%.
-- Collaborated closely with designers in **Figma** to ship pixel-accurate, reusable UI components.
-- **Stack:** React, Angular, TypeScript, TailwindCSS, SCSS, Node.js, Flutter, and Dart
-
-**Software Developer** · *AOLC* — South Africa · `Jan 2021 – Feb 2022`
-- Delivered internal-facing web-apps and systems end to end in a fast-paced startup environment.
-- Implemented CI/CD pipelines with **GitHub Actions**, reducing manual release effort and deployment errors.
-- **Stack:** C# .NET, Blazor, APSNET MVC, SQL, Restful API, Git & GitHub
-
-> *Open to senior frontend opportunities — see my [LinkedIn](https://www.linkedin.com/in/deltas-lee/) for the full history.*
-
----
-
-## 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Deltas-Lee/mental-health-chatbot">🌱 Mental Health Chatbot</a></h3>
-      <p>An AI-powered support chatbot built with <b>Next.js</b> and modern LLM integrations — focused on a calm, accessible conversational UI.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/AI-412991?style=flat-square&logo=openai&logoColor=white" alt="AI" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Deltas-Lee/capitec-bank-clone">🏦 Capitec Bank App Clone</a></h3>
-      <p>A pixel-faithful banking app rebuilt from scratch in <b>Flutter</b> to showcase UI engineering, state management, and mobile design fidelity.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-        <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
-      </p>
-    </td>
-  </tr>
-</table>
-
-> 📌 More projects live in my [pinned repositories](https://github.com/Deltas-Lee?tab=repositories) below.
-
----
-
-## 🏗️ Key Impact
-
-**WindowsForm → Angular+TypeScript migration** — Led the incremental migration of a legacy WindowsForm monolith to modern Angular app at LexisNexis. Solved framework coexistence via a microfrontend shell routing by path prefix, enabling squad-by-squad adoption without downtime. Result: **40% improvement in LCP** and **30% faster feature delivery**.
-
-**Design system architecture** — Built a shared Angular + TypeScript component library (Storybook, Chromatic visual regression, strict generic APIs) serving 4 squads. Cut UI development time by ~30% and enforced consistent UX across legal research products serving thousands of daily professional users.
-
-**Testing culture shift** — Introduced Cypress + Angular Testing Library to an untested codebase, scaling coverage from ~10% to **75%** in 6 months using risk-prioritized testing rather than blanket coverage mandates.
-
----
-
-<div align="center">
-
-### 💬 Seeking a Senior/Staff Frontend role where I can own architecture, design systems, and frontend platform decisions.
-
-<a href="mailto:deltaslep@gmail.com">deltaslep@gmail.com</a>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:0A66C2&height=120&section=footer&animation=fadeIn" width="100%" alt="footer banner" />
+- BSc Information Technology, North-West University (2018 – 2020)
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+- Certified Automation Professional (CAP)
+- Intermediate SQL
