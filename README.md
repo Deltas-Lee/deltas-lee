@@ -1,10 +1,10 @@
-![Senior Angular Developer and Flutter App Developer. Full-stack web and mobile, Johannesburg. 50k downloads on a production Flutter app.](assets/banner.png)
+![Senior Frontend Developer and Flutter App Developer. Full-stack web and mobile, Johannesburg. 50k downloads on a production Flutter app.](assets/banner.png)
 
 # Deltas Lephalala
 
 Johannesburg, South Africa · [LinkedIn](https://www.linkedin.com/in/deltas-lee/) · [Email](mailto:deltaslep@gmail.com) · [HackerRank](https://www.hackerrank.com/profile/deltaslep)
 
-Angular and Next.js on the web, Flutter on mobile, .NET behind both. Below: what I've shipped, what I'm building, and the code you can read. Open to senior Angular and Flutter roles.
+Angular and Next.js on the web, Flutter on mobile, .NET behind both. Below: what I've shipped, what I'm building, and the code you can read. Open to senior frontend and Flutter roles.
 
 ## Shipped
 
